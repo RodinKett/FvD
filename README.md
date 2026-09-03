@@ -19,10 +19,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Rodin Kettmann
 
   #### Je startniveau:
-  rood
+  Rood
 
   #### Je focus:
-  responsive
+  Responsive
  
 </details>
 
@@ -36,23 +36,17 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Je opdracht:
-  pagina 1: https://boardgamegeek.com
-  pagina 2: https://boardgamegeek.com/dashboard
+  pagina 1: https://dlo.mijnhva.nl/d2l/home
+  De DLO Home Pagina
+  pagina 2: https://dlo.mijnhva.nl/d2l/home/778436 
+  De DLO Frontend Pagina)
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  Explore
-  <img src="readme-images/bgg-explore-1.jfif" width="375px" alt="afbeelding van de explore pagina">
-  <img src="readme-images/bgg-explore-2.jfif" width="375px" alt="afbeelding van de explore pagina">
-  <img src="readme-images/bgg-explore-3.jfif" width="375px" alt="afbeelding van de explore pagina">
-  <img src="readme-images/bgg-explore-4.jfif" width="375px" alt="afbeelding van de explore pagina">
+  Home Pagina
+
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  Dashboard  
-  <img src="readme-images/bgg-dashboard-1.jfif" width="375px" alt="afbeelding van de dashboard pagina">
-  <img src="readme-images/bgg-dashboard-2.jfif" width="375px" alt="afbeelding van de dashboard pagina">
-  <img src="readme-images/bgg-dashboard-3.jfif" width="375px" alt="afbeelding van de dashboard pagina">
-  <img src="readme-images/bgg-dashboard-4.jfif" width="375px" alt="afbeelding van de dashboard pagina">
-  <img src="readme-images/bgg-dashboard-5.jfif" width="375px" alt="afbeelding van de dashboard pagina">
+  Frontend
  
 </details>
 
